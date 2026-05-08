@@ -12,7 +12,15 @@
   "type": "commonjs",
   "devDependencies": {
     "@types/node": "^25.6.2",
+    "eslint": "^10.3.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "prettier": "^3.8.3",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3"
-  }
+  },
+  "scripts": {
+  "lint": "eslint .",
+  "format": "prettier --write ."
+}
 }
